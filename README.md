@@ -1,3 +1,8 @@
+Preparação do ambiente
+- Criar um ambiente virtual para excutar o pipeline: python -m venv venv ou python3 -m venv venv
+- Instalar dependências: pip install -r requirements.txt
+- 
+
 Etapa 1 — Limpeza e Tratamento de Texto
 
 Durante a exploração inicial do texto foram encontradas tags e entidades html, caracteres de controle e url's.
