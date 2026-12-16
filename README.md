@@ -322,7 +322,7 @@ Na busca semântica seria interessante:
 - Avaliar modelos específicos para português;
 - Testar diferentes valores de `top_k`;
 
-Também seria interessante avaliar as notícias recuperados com julgamento humano, já que o score de similaridade não representa diretamente uma 
+Também seria interessante avaliar as notícias recuperados com julgamento humano.
 
 
 
