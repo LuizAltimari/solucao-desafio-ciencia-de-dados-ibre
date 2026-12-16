@@ -1,0 +1,54 @@
+[
+    {
+        "id":4,
+        "categoria_prevista":"Mercado de Trabalho"
+    },
+    {
+        "id":16,
+        "categoria_prevista":"Política Monetária"
+    },
+    {
+        "id":22,
+        "categoria_prevista":"Setor Externo e Câmbio"
+    },
+    {
+        "id":27,
+        "categoria_prevista":"Contas Públicas"
+    },
+    {
+        "id":29,
+        "categoria_prevista":"Mercado de Trabalho"
+    },
+    {
+        "id":31,
+        "categoria_prevista":"Atividade Econômica"
+    },
+    {
+        "id":33,
+        "categoria_prevista":"Mercado de Trabalho"
+    },
+    {
+        "id":37,
+        "categoria_prevista":"Política Monetária"
+    },
+    {
+        "id":41,
+        "categoria_prevista":"Inflação"
+    },
+    {
+        "id":42,
+        "categoria_prevista":"Inflação"
+    },
+    {
+        "id":47,
+        "categoria_prevista":"Mercado de Trabalho"
+    },
+    {
+        "id":60,
+        "categoria_prevista":"Contas Públicas"
+    },
+    {
+        "id":61,
+        "categoria_prevista":"Setor Externo e Câmbio"
+    }
+]
