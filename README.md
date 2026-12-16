@@ -271,7 +271,7 @@ Um ponto crítico é o desempenho da categoria Atividade Econômica, que apresen
 
 Em contrapartida, Contas Públicas apresentou precision de 1,00, indicando que todas as notícias classificadas pelo modelo nessa categoria estavam corretas, embora o recall de 0,62 demonstre que parte das notícias reais dessa classe não foi recuperada.
 
-### 5.4. Modelo final e previsões
+### Modelo Final e Previsões
 
 Após a comparação, o LinearSVC foi ajustado utilizando todas as 50 notícias categorizadas.
 
@@ -288,24 +288,10 @@ As 13 notícias sem categoria foram então classificadas, e suas previsões fora
 ```text
 resultado/previsoes.json
 ```
-Id	Categoria prevista
-4	Mercado de Trabalho
-16	Política Monetária
-22	Setor Externo e Câmbio
-27	Contas Públicas
-29	Mercado de Trabalho
-31	Atividade Econômica
-33	Mercado de Trabalho
-37	Política Monetária
-41	Inflação
-42	Inflação
-47	Mercado de Trabalho
-60	Contas Públicas
-61	Setor Externo e Câmbio
 
 ## Avaliação crítica
 
-# Pontos Positivos
+### Pontos Positivos
 
 - A limpeza dos textos conseguiu remover elementos de formatação HTML, URLs e caracteres de controle, deixando os documentos mais adequados para as etapas de PLN.
 
@@ -317,14 +303,14 @@ Id	Categoria prevista
 
 - A utilização de `random_state=42`, o armazenamento dos embeddings e a exportação do modelo treinado facilitam a repetição dos experimentos e a utilização posterior da solução.
 
-# Pontos Negativos
+### Pontos Negativos
 
 - Algumas consultas não apresentaram uma ordenação satisfatória. Em alguns casos, notícias não relacionadas diretamente ao assunto apareceram antes de documentos mais relevantes.
 
 - O F1-macro próximo de 0,54 indica desempenho moderado. A categoria Atividade Econômica apresentou resultado ruim, com F1-score igual a zero. Seria mais prudente tratar as previsões finais com sugestões automatizadas, e não classificações finais.
 
 
-## Possíveis melhorias
+### Possíveis melhorias
 
 - A principal melhoria seria aumentar a quantidade de notícias categorizadas, buscando exemplos mais variados e representativos de cada classe.
 
